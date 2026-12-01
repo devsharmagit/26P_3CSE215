@@ -6,7 +6,7 @@ learned baseline. The same engine is used for a controlled study of **what** a r
 threshold should be set, evaluated on the raw CICIDS2017 captures.
 
 Paper: *What a Rule Measures Matters More Than How Its Threshold Is Set: Port-Scan Evidence from a Transparent
-Rule-Based IDS on CICIDS2017* — Surinder Pal Singh, Dev Sharma, Megha, Vaibhav Sinha, School of Computer Science and
+Rule-Based IDS on CICIDS2017* — Surinder Pal Singh, Dev Sharma, Megha, Vaibhav Sinha, Durgesh Chaudhary, School of Computer Science and
 Engineering, IILM University, Greater Noida, India.
 
 ## Features

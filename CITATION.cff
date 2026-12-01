@@ -6,6 +6,7 @@ authors:
   - name: "Dev Sharma"
   - name: "Megha"
   - name: "Vaibhav Sinha"
+  - name: "Durgesh Chaudhary"
 preferred-citation:
   type: article
   title: "What a Rule Measures Matters More Than How Its Threshold Is Set: Port-Scan Evidence from a Transparent Rule-Based IDS on CICIDS2017"
@@ -14,4 +15,5 @@ preferred-citation:
     - name: "Dev Sharma"
     - name: "Megha"
     - name: "Vaibhav Sinha"
+    - name: "Durgesh Chaudhary"
   notes: "Manuscript, School of Computer Science and Engineering, IILM University, Greater Noida, India."
